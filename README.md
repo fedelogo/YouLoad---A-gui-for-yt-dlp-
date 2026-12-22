@@ -27,20 +27,20 @@ No extra Python packages are needed: the app uses only the standard library.
 
 ## Installation
 
-**Windows**
+**Windows (tested)**
 
 ```bash
 winget install yt-dlp
 winget install ffmpeg
 ```
 
-**macOS** (Homebrew)
+**macOS** (Homebrew) (untested)
 
 ```bash
 brew install yt-dlp ffmpeg python-tk
 ```
 
-**Linux** (Debian/Ubuntu)
+**Linux** (Debian/Ubuntu) (untested)
 
 ```bash
 sudo apt install python3-tk ffmpeg pipx
@@ -53,7 +53,7 @@ pipx install yt-dlp
 python YouLoad.v1.py
 ```
 
-On macOS and Linux use `python3`. At startup, the top-right corner shows whether yt-dlp and ffmpeg were found.
+On macOS and Linux use `python3`. At startup, the top-right corner shows whether yt-dlp and ffmpeg were found. The program may won't be as good as on windows.
 
 ## Usage
 
